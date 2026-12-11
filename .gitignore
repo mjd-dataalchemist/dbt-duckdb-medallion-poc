@@ -1,0 +1,28 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Bases de datos DuckDB
+*.duckdb
+*.duckdb.wal
+
+# Archivos generados por dbt
+target/
+dbt_packages/
+logs/
+
+# Configuración local del editor
+.vscode/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
